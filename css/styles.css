@@ -1,0 +1,502 @@
+/* Portfolio professionnel de Nadjet Maouchi
+   Couleurs principales : bleu marine et doré.
+   Le site s'adapte aux téléphones, tablettes et ordinateurs.
+*/
+
+
+/* 1. Définition des couleurs du site */
+
+/* Les variables permettent de réutiliser les mêmes couleurs
+   dans plusieurs parties du site sans répéter leurs codes. */
+
+:root {
+    --marine: #1b2a4a;
+    --marine-clair: #2c4170;
+    --dore: #c9a227;
+    --dore-clair: #e3c766;
+    --fond: #f7f5f0;
+    --blanc: #ffffff;
+    --texte: #2b2b2b;
+    --gris: #6b6b6b;
+    --erreur: #b3261e;
+    --succes: #2e7d32;
+}
+
+
+/* 2. Style général de la page */
+
+/* Permet de calculer la taille des éléments
+   en incluant les bordures et les espaces intérieurs. */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Permet de défiler doucement vers une section
+   lorsqu'on clique sur un lien du menu. */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Définit la police, la couleur du texte,
+   la couleur du fond et l'espacement entre les lignes. */
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--texte);
+    background-color: var(--fond);
+}
+
+/* Applique la couleur bleu marine aux titres. */
+
+h1,
+h2,
+h3 {
+    color: var(--marine);
+    line-height: 1.2;
+}
+
+/* Définit la taille des titres des sections. */
+
+h2 {
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+/* Ajoute une petite ligne dorée sous chaque titre h2
+   pour décorer et séparer les sections. */
+
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    margin-top: 0.5rem;
+    background-color: var(--dore);
+}
+
+/* Définit la couleur générale des liens. */
+
+a {
+    color: var(--marine-clair);
+}
+
+/* Affiche un contour doré autour de l'élément sélectionné.
+   Cela facilite la navigation avec le clavier. */
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus {
+    outline: 3px solid var(--dore);
+    outline-offset: 2px;
+}
+
+
+/* 3. En-tête et menu de navigation */
+
+/* L'en-tête reste visible en haut de la page
+   lorsque l'utilisateur descend dans le site.
+   Flexbox permet d'organiser et de centrer les éléments. */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    background-color: var(--marine);
+}
+
+/* Personnalise mon nom dans l'en-tête
+   avec une couleur dorée et un texte en gras. */
+
+header>a {
+    color: var(--dore);
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Organise les liens du menu horizontalement.
+   Les liens peuvent passer à la ligne sur un petit écran.
+   Les puces de la liste sont supprimées. */
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Personnalise les liens du menu avec un texte blanc
+   et prépare un changement de couleur progressif. */
+
+nav a {
+    color: var(--blanc);
+    text-decoration: none;
+    padding: 0.25rem 0.5rem;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s, border-color 0.3s;
+}
+
+/* Le lien devient doré lorsque la souris passe dessus. */
+
+nav a:hover {
+    color: var(--dore);
+    border-bottom-color: var(--dore);
+}
+
+
+/* 4. Organisation des sections */
+
+/* Limite la largeur des sections pour faciliter la lecture.
+   Centre les sections et ajoute des espaces intérieurs.
+   scroll-margin-top évite de cacher les titres sous le menu. */
+
+section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 1.25rem;
+    scroll-margin-top: 120px;
+}
+
+
+/* 5. Section Accueil */
+
+/* La section Accueil occupe toute la largeur de la page.
+   Le texte est centré sur un fond bleu marine. */
+
+#accueil {
+    max-width: none;
+    text-align: center;
+    padding: 4rem 1.25rem;
+    color: var(--blanc);
+    background-color: var(--marine);
+}
+
+/* Agrandit mon nom et l'affiche en blanc. */
+
+#accueil h1 {
+    margin: 0 0 0.5rem;
+    font-size: 2.2rem;
+    color: var(--blanc);
+}
+
+/* Met en valeur le premier paragraphe de l'accueil,
+   qui présente mon programme d'études. */
+
+#accueil p:first-of-type {
+    color: var(--dore);
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+
+/* 6. Style des boutons */
+
+/* Donne le même style aux boutons du site :
+   un fond doré, un texte bleu marine et des coins arrondis. */
+
+.bouton {
+    display: inline-block;
+    margin: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid var(--dore);
+    border-radius: 30px;
+    background-color: var(--dore);
+    color: var(--marine);
+    font-weight: bold;
+    font-size: 1rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+/* Lorsque la souris passe sur un bouton,
+   sa couleur devient plus claire et il monte légèrement. */
+
+.bouton:hover {
+    background-color: var(--dore-clair);
+    transform: translateY(-3px);
+}
+
+
+/* 7. Cartes des compétences et des projets */
+
+/* Utilise CSS Grid pour organiser les cartes.
+   Sur un téléphone, les cartes sont affichées
+   dans une seule colonne pour faciliter la lecture. */
+
+.grille-competences,
+.grille-projets {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+/* Personnalise chaque carte avec un fond blanc,
+   une bordure dorée, des coins arrondis et une ombre. */
+
+.carte {
+    padding: 1.25rem;
+    border-top: 4px solid var(--dore);
+    border-radius: 8px;
+    background-color: var(--blanc);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* La carte monte légèrement et son ombre devient
+   plus visible lorsque la souris passe dessus. */
+
+.carte:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Ajoute un espace sous les titres des cartes. */
+
+.carte h3 {
+    margin: 0 0 0.5rem;
+}
+
+/* Définit les espaces autour des paragraphes des cartes. */
+
+.carte p {
+    margin: 0.25rem 0;
+}
+
+/* Affiche les technologies utilisées dans chaque projet
+   avec une couleur grise et un texte en italique. */
+
+.carte-projet p:last-child {
+    margin-top: 0.75rem;
+    color: var(--gris);
+    font-style: italic;
+}
+
+
+/* 8. Boutons de filtrage des projets */
+
+/* Organise les boutons de filtrage avec Flexbox.
+   Ils peuvent passer à la ligne sur un petit écran. */
+
+#filtres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+/* Personnalise les boutons Tous, Java, Mobile et Web
+   avec un fond blanc et une bordure bleu marine. */
+
+.bouton-filtre {
+    padding: 0.5rem 1.25rem;
+    border: 2px solid var(--marine);
+    border-radius: 20px;
+    background-color: var(--blanc);
+    color: var(--marine);
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Change la couleur du bouton lorsque
+   l'utilisateur passe la souris dessus. */
+
+.bouton-filtre:hover {
+    background-color: var(--marine);
+    color: var(--blanc);
+}
+
+
+/* 9. Formulaire de contact */
+
+/* Utilise Flexbox pour placer les champs du formulaire
+   les uns sous les autres avec un espace entre eux. */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 600px;
+    margin-top: 1.5rem;
+}
+
+/* Affiche les noms des champs en gras et en bleu marine. */
+
+label {
+    font-weight: bold;
+    color: var(--marine);
+}
+
+/* Personnalise les champs de saisie et la zone de message
+   avec des bordures grises et des coins arrondis. */
+
+input,
+textarea {
+    padding: 0.75rem;
+    border: 2px solid #d0d0d0;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+/* La bordure devient dorée lorsque
+   l'utilisateur sélectionne un champ. */
+
+input:focus,
+textarea:focus {
+    border-color: var(--dore);
+}
+
+/* Place le bouton de validation à gauche du formulaire. */
+
+form .bouton {
+    align-self: flex-start;
+    margin: 0.5rem 0 0;
+}
+
+/* Affiche le message d'erreur en rouge.
+   Cette classe est ajoutée par JavaScript
+   lorsque le formulaire contient une erreur. */
+
+.retour-erreur {
+    color: var(--erreur);
+    font-weight: bold;
+}
+
+/* Affiche le message de confirmation en vert.
+   Cette classe est ajoutée par JavaScript
+   lorsque les informations saisies sont valides. */
+
+.retour-succes {
+    color: var(--succes);
+    font-weight: bold;
+}
+
+
+/* 10. Pied de page */
+
+/* Personnalise le pied de page avec un fond bleu marine
+   et un texte blanc centré. */
+
+footer {
+    padding: 2rem 1.25rem;
+    text-align: center;
+    color: var(--blanc);
+    background-color: var(--marine);
+}
+
+/* Définit les espaces entre les paragraphes du pied de page. */
+
+footer p {
+    margin: 0.25rem 0;
+}
+
+/* Place les liens GitHub et Courriel sur la même ligne
+   et supprime les puces de la liste. */
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 1rem 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Affiche les liens du pied de page en doré. */
+
+footer a {
+    color: var(--dore);
+}
+
+/* La couleur des liens devient plus claire au survol. */
+
+footer a:hover {
+    color: var(--dore-clair);
+}
+
+
+/* 11. Adaptation aux écrans moyens */
+
+/* Cette partie s'applique lorsque la largeur de l'écran
+   atteint 640 pixels avec une taille de référence de 16 pixels.
+   Elle permet d'adapter le site aux écrans plus larges. */
+
+@media (min-width: 40rem) {
+
+    /* Place mon nom à gauche et le menu à droite. */
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1rem 2rem;
+    }
+
+    /* Adapte l'espace de défilement sous le menu. */
+
+    section {
+        scroll-margin-top: 80px;
+    }
+
+    /* Augmente les espaces dans la section Accueil. */
+
+    #accueil {
+        padding: 6rem 2rem;
+    }
+
+    /* Augmente la taille de mon nom sur les grands écrans. */
+
+    #accueil h1 {
+        font-size: 3rem;
+    }
+
+    /* Affiche les compétences dans deux colonnes. */
+
+    .grille-competences {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Affiche les projets dans deux colonnes. */
+
+    .grille-projets {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* 12. Adaptation aux grands écrans */
+
+/* Cette partie s'applique à partir de 1024 pixels
+   avec une taille de référence de 16 pixels.
+   Elle utilise l'espace disponible sur les grands écrans. */
+
+@media (min-width: 64rem) {
+
+    /* Affiche les compétences dans quatre colonnes. */
+
+    .grille-competences {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Affiche les projets dans trois colonnes. */
+
+    .grille-projets {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

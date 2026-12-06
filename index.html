@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nadjet Maouchi | Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+</head>
+
+<body>
+
+  <header>
+    <a href="#accueil">Nadjet Maouchi</a>
+
+    <nav>
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="accueil">
+      <h1>Nadjet Maouchi</h1>
+      <p>Étudiante en programmation informatique</p>
+      <p>Bienvenue sur mon portfolio professionnel.
+        Découvrez mon parcours, mes compétences et mes réalisations.</p>
+      <a href="#projets" class="bouton">Voir mes projets</a>
+      <a href="assets/CV-Nadjet-Maouchi.pdf" class="bouton" download>Télécharger mon CV</a>
+    </section>
+
+    <section id="a-propos">
+      <h2>À propos</h2>
+      <p>Je suis étudiante en programmation informatique au Collège
+        La Cité. Curieuse, motivée et organisée, je souhaite développer
+        mes connaissances en informatique et acquérir de nouvelles
+        compétences professionnelles. Mon objectif est de participer
+        à la réalisation de projets innovants et de construire
+        une carrière dans le domaine du développement informatique.</p>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <p>Au cours de ma formation, j'ai développé des compétences
+        en programmation, en développement Web et en résolution
+        de problèmes informatiques. Je continue à enrichir mes
+        connaissances à travers des exercices pratiques et
+        des projets académiques.</p>
+
+      <div class="grille-competences">
+
+        <div class="carte">
+          <h3>HTML</h3>
+          <p>Structure des pages Web.</p>
+        </div>
+
+        <div class="carte">
+          <h3>CSS</h3>
+          <p>Design et mise en page Web.</p>
+        </div>
+
+        <div class="carte">
+          <h3>JavaScript</h3>
+          <p>Interactivité des pages Web.</p>
+        </div>
+
+        <div class="carte">
+          <h3>Java</h3>
+          <p>Programmation orientée objet.</p>
+        </div>
+
+        <div class="carte">
+          <h3>C#</h3>
+          <p>Développement d'applications.</p>
+        </div>
+
+        <div class="carte">
+          <h3>Git et GitHub</h3>
+          <p>Gestion de versions.</p>
+        </div>
+
+        <div class="carte">
+          <h3>Linux</h3>
+          <p>Gestion des systèmes et des fichiers.</p>
+        </div>
+
+        <div class="carte">
+          <h3>Android Studio</h3>
+          <p>Développement d'applications mobiles.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+
+      <p>Découvrez une sélection de mes projets réalisés durant
+        ma formation en programmation informatique. Ces réalisations
+        illustrent mes compétences techniques, ma capacité à résoudre
+        des problèmes et ma progression dans le domaine informatique.</p>
+
+      <div id="filtres">
+        <button type="button" class="bouton-filtre" data-categorie="Tous">Tous</button>
+        <button type="button" class="bouton-filtre" data-categorie="Java">Java</button>
+        <button type="button" class="bouton-filtre" data-categorie="Mobile">Mobile</button>
+        <button type="button" class="bouton-filtre" data-categorie="Web">Web</button>
+      </div>
+
+      <div id="liste-projets" class="grille-projets">
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <p>Vous souhaitez échanger avec moi, en savoir plus sur mon
+        parcours ou me proposer une opportunité professionnelle ?
+        N'hésitez pas à me contacter en utilisant le formulaire
+        ci-dessous.</p>
+
+      <p>Ou écrivez-moi directement :
+        <a href="mailto:maouchinadjet5@gmail.com">maouchinadjet5@gmail.com</a>
+      </p>
+
+      <form id="formulaire-contact" novalidate>
+
+        <label for="nom">Nom complet</label>
+        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+
+        <label for="email">Adresse courriel</label>
+        <input type="email" id="email" name="email" placeholder="Votre adresse courriel" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+
+        <button type="submit" class="bouton">
+          Envoyer le message
+        </button>
+
+      </form>
+
+      <p id="confirmation" aria-live="polite"></p>
+
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Nadjet Maouchi. Tous droits réservés.</p>
+    <p>Étudiante en programmation informatique | Collège La Cité</p>
+    <ul>
+      <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="mailto:maouchinadjet5@gmail.com">Courriel</a></li>
+    </ul>
+    <a href="#accueil">Retour en haut ↑</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
