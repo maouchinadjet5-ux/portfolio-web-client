@@ -1,64 +1,128 @@
 # Journal d'usage de l'IA
 
 - **Étudiante :** Nadjet Maouchi
+- **Matricule :** 2757830
 - **Cours :** Introduction à la programmation web client
-- **Outils utilisés :** Claude (Anthropic)
+- **Établissement :** Collège La Cité
+- **Outil utilisé :** Claude
 - **Usage d'une IA :** oui
 
 ---
 
-## Entrée 1 — 2026-12-04
+## Entrée 1 — 2026-12-04 : HTML
 
 - **Outil :** Claude
-- **Besoin / prompt résumé :** Comprendre les consignes du projet final (portfolio) et commencer étape par étape.
-- **Ce qui a été proposé :**
-  - Une explication simple de l'énoncé, des 7 sections obligatoires et de la grille d'évaluation.
-  - La structure des dossiers (`css/`, `js/`, `assets/`) et la base du fichier `index.html`.
-  - Un bouton « Télécharger mon CV » (demande du prof en classe).
-- **Ce que j'ai gardé / modifié / rejeté :**
-  - Gardé : la structure des dossiers, que j'ai créée moi-même dans VS Code.
-  - Gardé : la base HTML (`<!DOCTYPE>`, `<head>`, `<meta>`, `<title>`, `<h1>`), testée avec Live Server.
-  - Gardé : le menu de navigation (`<header>`, `<nav>`, liens par ancres).
-- **Ce que j'ai appris / vérifié :**
-  - Pourquoi séparer HTML, CSS et JS dans des dossiers différents.
-  - Pourquoi `index.html` doit être à la racine (page d'accueil sur GitHub Pages).
-  - À quoi servent `lang="fr"`, `charset="UTF-8"` (accents) et `viewport` (téléphone).
-  - J'ai testé la page dans le navigateur avec Go Live.
+
+- **Besoin :** vérifier mon code HTML et corriger les erreurs.
+
+- **Aide reçue :** vérification de la structure HTML,
+  correction des erreurs et propositions de code.
+
+- **Mon apport :** personnalisation des sections,
+  de mes informations et de mes projets.
+
+- **Ce que j'ai appris / vérifié :** séparer le HTML, le CSS et le JavaScript.
+  J'ai testé ma page avec Live Server.
 
 ---
 
-## Entrée 2 — 2026-12-05
+## Entrée 2 — 2026-12-05 et 2026-12-06 : JavaScript
 
 - **Outil :** Claude
-- **Besoin / prompt résumé :** Créer les sections, les compétences, les projets en JavaScript et le filtre. Comprendre et corriger mes erreurs.
-- **Ce qui a été proposé :**
-  - Les sections avec un `id` pour que les liens du menu fonctionnent.
-  - Les compétences sous forme de cartes.
-  - Un tableau d'objets pour les projets, une fonction `afficherProjets(liste)` et le filtre par catégorie.
-- **Ce que j'ai gardé / modifié / rejeté :**
-  - J'ai écrit moi-même tous les textes (accueil, à propos, introductions des sections).
-  - J'ai choisi moi-même mes compétences (8 cartes avec un `<h3>` et une description), au lieu de la simple liste proposée.
-  - J'ai écrit les descriptions de mes 3 projets.
-  - J'ai écrit la boucle avec `for...of` au lieu de `forEach`, et ajouté « Technologies : ».
-  - Claude m'a conseillé d'ajouter un paramètre `liste` à ma fonction pour pouvoir filtrer : j'ai gardé ce conseil.
-  - J'ai écrit le code du filtre en renommant la variable `boutonsFiltres`.
-  - J'ai ajouté `type="button"` aux boutons du filtre.
-  - Question en attente pour le prof : le CV doit-il se télécharger (`download`) ou s'ouvrir dans un nouvel onglet ?
-- **Erreurs corrigées :**
-  - Balises `<body>` et `<main>` en double : j'avais collé du code sans effacer l'ancien.
-  - Erreur 404 sur `main.js` : j'avais écrit `src="main.js"` au lieu de `src="js/main.js"` (chemin relatif).
-  - Erreur `Cannot set properties of null` : la boîte `<div id="liste-projets">` manquait dans mon HTML.
-- **Ce que j'ai appris / vérifié :**
-  - La différence entre `id` (unique) et `class` (réutilisable).
-  - Les chemins relatifs et pourquoi ils sont nécessaires pour GitHub Pages.
-  - Lire une erreur dans la console (F12) pour trouver un bug.
-  - `getElementById`, `querySelectorAll`, `addEventListener`, `innerHTML`, `filter`, `dataset`.
-  - J'ai testé chaque bouton du filtre dans le navigateur.
+
+- **Besoin :** résoudre les difficultés rencontrées
+  dans certaines fonctionnalités JavaScript.
+
+- **Aide reçue :** Claude m'a aidée à réaliser le
+  filtrage des projets et la validation du formulaire
+  avec des propositions de code et des explications.
+
+- **Mon apport :** personnalisation des projets,
+  intégration du code et test des fonctionnalités.
+
+- **Ce que j'ai appris / vérifié :** lire les erreurs dans la console (F12).
+  J'ai testé le filtre et le formulaire.
 
 ---
 
-## Bilan (à compléter à la fin du projet)
+## Entrée 3 — 2026-12-06 : CSS
 
-- **Répartition approximative :** idée __ %, code __ %, texte __ %, débogage __ %
-- **Ce qui aurait pris plus de temps sans IA :**
-- **Ce que je sais expliquer sans l'outil :**
+- **Outil :** Claude
+
+- **Besoin :** améliorer la présentation de mon portfolio.
+
+- **Aide reçue :** Claude m'a aidée à adapter mon site
+  aux différentes tailles d'écran avec des propositions
+  de code CSS et des explications sur les media queries.
+
+- **Mon apport :** choix des couleurs, personnalisation
+  du design et intégration des modifications.
+
+- **Ce que j'ai appris / vérifié :** les media queries, `:hover` et `:focus`.
+  J'ai testé mon site en version téléphone.
+
+---
+
+## Entrée 4 — 2026-12-06 : GitHub
+
+- **Outil :** Claude
+
+- **Besoin :** publier mon portfolio sur Internet.
+
+- **Aide reçue :** Claude m'a expliqué les étapes
+  pour configurer GitHub Pages.
+
+- **Mon apport :** création du dépôt, ajout des fichiers
+  et configuration de GitHub Pages.
+
+- **Ce que j'ai appris / vérifié :** les chemins relatifs fonctionnent en ligne.
+  J'ai vérifié mon site sur GitHub Pages.
+
+---
+
+## Entrée 5 — 2026-12-07 : documentation
+
+- **Outil :** Claude
+
+- **Besoin :** organiser la documentation du projet.
+
+- **Aide reçue :** propositions de rédaction et
+  amélioration du README.
+
+- **Mon apport :** personnalisation des informations
+  et organisation de la documentation.
+
+- **Ce que j'ai appris / vérifié :** présenter mon projet clairement dans le README.
+
+---
+
+## Bilan personnel
+
+J'ai utilisé Claude pour vérifier mon code,
+corriger certaines erreurs et obtenir de l'aide
+dans les parties les plus difficiles de mon projet.
+
+J'ai personnalisé mon portfolio, intégré les solutions
+proposées et testé les fonctionnalités.
+
+### Répartition approximative de l'aide de l'IA
+
+- Idée : 50 %
+- Code : 50 %
+- Texte : 10 %
+- Débogage : 50 %
+
+### Ce qui aurait pris plus de temps sans IA
+
+La correction des erreurs, le design responsive,
+le filtrage des projets et la validation du formulaire.
+
+### Ce que je sais expliquer sans l'outil
+
+Le rôle du HTML, du CSS et du JavaScript,
+la structure du portfolio et la navigation entre
+les différentes sections.
+
+Je continue à réviser les fonctionnalités JavaScript
+pour pouvoir expliquer et modifier mon code
+de manière autonome.
