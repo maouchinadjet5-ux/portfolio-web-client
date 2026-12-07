@@ -1,62 +1,70 @@
-# Portfolio de Nadjet Maouchi
+# Portfolio professionnel - Nadjet Maouchi
 
-Portfolio web personnel réalisé dans le cadre du cours **Introduction à la programmation web client** (Collège La Cité).
+## Présentation
 
-- **Site en ligne (GitHub Pages) :** https://NOM-UTILISATEUR.github.io/NOM-DU-DEPOT/
-- **Dépôt GitHub :** https://github.com/NOM-UTILISATEUR/NOM-DU-DEPOT
+Je suis étudiante en programmation informatique au Collège La Cité.
+Ce portfolio présente mon parcours, mes compétences et mes projets réalisés pendant ma formation.
 
-## Technologies
+## Technologies utilisées
 
-- HTML (balisage sémantique)
-- CSS (feuille externe, design réactif)
-- JavaScript (DOM, événements, tableau d'objets), sans framework
+- HTML5 : structure du site.
+- CSS3 : design et adaptation aux écrans.
+- JavaScript : interactivité et manipulation du DOM.
+- GitHub : hébergement du projet.
+- GitHub Pages : publication du site.
 
-## Ouvrir le projet en local
+## Sections du portfolio
 
-1. Cloner le dépôt :
-   ```
-   git clone https://github.com/NOM-UTILISATEUR/NOM-DU-DEPOT.git
-   ```
+- En-tête et navigation
+- Accueil
+- À propos
+- Compétences
+- Projets
+- Contact
+- Pied de page
+
+## Fonctionnalités
+
+- Navigation entre les sections.
+- Affichage dynamique des projets.
+- Filtrage des projets par catégorie.
+- Validation du formulaire de contact sans envoi réel de courriel.
+- Téléchargement du CV.
+- Design responsive.
+- Effets de survol des boutons et des cartes.
+
+## Structure du projet
+
+- index.html : structure du site.
+- css/styles.css : design du site.
+- js/main.js : fonctionnalités JavaScript.
+- assets/ : fichier PDF du CV.
+- README.md : présentation du projet.
+- JOURNAL-IA.md : utilisation de l'intelligence artificielle.
+
+## Comment ouvrir le projet
+
+1. Télécharger ou cloner le dépôt GitHub.
 2. Ouvrir le dossier dans Visual Studio Code.
-3. Ouvrir `index.html` dans un navigateur, ou cliquer sur **Go Live** (extension Live Server).
+3. Ouvrir index.html avec Live Server.
 
-## Structure du dépôt
+## Commande pour cloner le projet
 
-```
-portfolio/
-├── index.html        Page principale
-├── css/
-│   └── styles.css    Feuille de style
-├── js/
-│   └── main.js       Projets, filtre, formulaire
-├── assets/           CV (PDF)
-├── JOURNAL-IA.md     Journal d'usage de l'IA
-└── README.md
+```bash
+git clone https://github.com/maouchinadjet5-ux/portfolio-web-client.git
 ```
 
-## Sections du site
+## Liens du projet
 
-1. En-tête et navigation (liens par ancres)
-2. Accueil : nom, accroche, bouton vers les projets, téléchargement du CV
-3. À propos
-4. Compétences (8 cartes)
-5. Projets (générés en JavaScript)
-6. Contact (formulaire avec validation)
-7. Pied de page
-
-## Fonctionnalités JavaScript
-
-- [x] Projets générés à partir d'un **tableau d'objets** et affichés dans le DOM
-- [x] **Filtre des projets** par catégorie (Tous, Java, Mobile, Web)
-- [ ] Validation du formulaire de contact (`preventDefault`, message de succès ou d'erreur)
-- [ ] Menu compact sur petit écran
-
-## Bonus réalisés
-
-- [x] Filtre des projets
-- [ ] Menu mobile animé
-- [ ] Mode clair / sombre
+- GitHub : https://github.com/maouchinadjet5-ux/portfolio-web-client
+- GitHub Pages : https://maouchinadjet5-ux.github.io/portfolio-web-client/
 
 ## Auteure
 
 Nadjet Maouchi
+
+Programme : Programmation informatique
+
+Établissement : Collège La Cité
+
+Année : 2026
