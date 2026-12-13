@@ -500,3 +500,13 @@ footer a:hover {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+/* Photo de profil */
+.photo-profil {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #c9a227;
+  display: block;
+  margin: 0 auto 20px;
+}
