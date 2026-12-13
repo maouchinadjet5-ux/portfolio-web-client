@@ -17,6 +17,7 @@ mes compétences et mes projets réalisés pendant ma formation.
 - JavaScript : interactivité et manipulation du DOM.
 - GitHub : gestion des versions et hébergement du projet.
 - GitHub Pages : publication du site.
+- Vercel : publication et hébergement du portfolio.
 
 ## Sections du portfolio
 
@@ -74,10 +75,12 @@ mes compétences et mes projets réalisés pendant ma formation.
 git clone https://github.com/maouchinadjet5-ux/portfolio-web-client.git
 ```
 
+
 ## Liens du projet
 
 - GitHub : https://github.com/maouchinadjet5-ux/portfolio-web-client
 - GitHub Pages : https://maouchinadjet5-ux.github.io/portfolio-web-client/
+- Vercel : https://portfolio-web-client.vercel.app/
 
 ## Auteure
 
