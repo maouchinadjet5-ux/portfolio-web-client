@@ -94,6 +94,27 @@
 
 - **Ce que j'ai appris / vérifié :** présenter mon projet clairement dans le README.
 
+## Entrée 6 — 2026-12-13 : dernières modifications
+
+
+- **Outil :** claud 
+
+- **Besoin :** apporter les dernières améliorations à mon portfolio.
+
+- **Aide reçue :** correction de l'avertissement du navigateur
+  avec l'ajout de l'attribut `autocomplete` et aide aux modifications du site.
+
+- **Modifications réalisées :**
+  - Ouverture du CV dans un nouvel onglet selon la recommandation du professeur.
+  - Actualisation de la section « À propos » selon mon CV.
+  - Mise à jour des compétences Java et C#.
+  - Ajout d'une photo de profil.
+  - Mise à jour du README.
+  - Mise à jour des fichiers sur GitHub.
+
+---
+
+
 ---
 
 ## Bilan personnel
