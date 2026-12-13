@@ -113,9 +113,22 @@
   - Mise à jour des fichiers sur GitHub.
 
 ---
+## Entrée 7 — 2026-12-13 : publication sur Vercel
 
+- **Outil :** claud
+
+- **Besoin :** publier mon portfolio sur Vercel selon les consignes du professeur.
+
+- **Aide reçue :** explication des étapes de configuration et de publication.
+
+- **Mon apport :** création du compte Vercel, connexion à GitHub,
+  importation du projet et publication du portfolio.
+
+- **Ce que j'ai appris / vérifié :** publier un site web sur Vercel
+  à partir d'un dépôt GitHub.
 
 ---
+
 
 ## Bilan personnel
 
