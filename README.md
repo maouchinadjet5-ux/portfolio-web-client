@@ -1,35 +1,54 @@
+
 # Portfolio professionnel - Nadjet Maouchi
 
 ## Présentation
 
-Je suis étudiante en programmation informatique au Collège La Cité.
-Ce portfolio présente mon parcours, mes compétences et mes projets réalisés pendant ma formation.
+Je suis étudiante en programmation informatique au Collège La Cité
+et titulaire d'un master en administration et sécurité des réseaux
+obtenu à l'Université de Béjaïa en Algérie.
+
+Ce portfolio présente mon parcours, mes expériences professionnelles,
+mes compétences et mes projets réalisés pendant ma formation.
 
 ## Technologies utilisées
 
 - HTML5 : structure du site.
 - CSS3 : design et adaptation aux écrans.
 - JavaScript : interactivité et manipulation du DOM.
-- GitHub : hébergement du projet.
+- GitHub : gestion des versions et hébergement du projet.
 - GitHub Pages : publication du site.
 
 ## Sections du portfolio
 
 - En-tête et navigation
-- Accueil
+- Accueil avec photo de profil
 - À propos
 - Compétences
 - Projets
 - Contact
 - Pied de page
 
+## Compétences présentées
+
+- HTML
+- CSS
+- JavaScript
+- Java
+- C#
+- Git et GitHub
+- Linux
+- Android Studio
+- Kotlin
+
 ## Fonctionnalités
 
 - Navigation entre les sections.
+- Affichage d'une photo de profil.
 - Affichage dynamique des projets.
 - Filtrage des projets par catégorie.
 - Validation du formulaire de contact sans envoi réel de courriel.
-- Téléchargement du CV.
+- Saisie automatique du nom et du courriel avec autocomplete.
+- Ouverture du CV dans un nouvel onglet avec possibilité de téléchargement.
 - Design responsive.
 - Effets de survol des boutons et des cartes.
 
@@ -38,7 +57,8 @@ Ce portfolio présente mon parcours, mes compétences et mes projets réalisés 
 - index.html : structure du site.
 - css/styles.css : design du site.
 - js/main.js : fonctionnalités JavaScript.
-- assets/ : fichier PDF du CV.
+- assets/CV-Nadjet-Maouchi.pdf : curriculum vitae.
+- assets/photo.jpg : photo de profil.
 - README.md : présentation du projet.
 - JOURNAL-IA.md : utilisation de l'intelligence artificielle.
 
